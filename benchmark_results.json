@@ -1,0 +1,49 @@
+{
+  "required_n_per_arm_mde_1_5pct": 6693,
+  "srm_check": {
+    "n_control": 1500,
+    "n_treat": 1500,
+    "chi2_stat": 0.0,
+    "p_value": 1.0,
+    "srm_detected": false
+  },
+  "cuped": {
+    "theta": 0.8476,
+    "variance_reduction_pct": 0.8682,
+    "raw": {
+      "control_mean": 42.3034,
+      "treat_mean": 43.0961,
+      "ate_diff": 0.7927,
+      "std_error": 0.4018,
+      "t_stat": 1.973,
+      "p_value": 0.048586,
+      "significant": true
+    },
+    "cuped": {
+      "control_mean": 42.253,
+      "treat_mean": 43.1465,
+      "ate_diff": 0.8935,
+      "std_error": 0.1458,
+      "t_stat": 6.1264,
+      "p_value": 0.0,
+      "significant": true
+    }
+  },
+  "raw_bootstrap_95_ci": [
+    0.0453,
+    1.6559
+  ],
+  "bh_fdr_rejected": [
+    true,
+    true,
+    false,
+    false,
+    false
+  ],
+  "causal_uplift": {
+    "doubly_robust_pehe": 0.3925,
+    "t_learner_pehe": 0.3675,
+    "overall_mean_cate": 0.5576,
+    "top_quartile_targeted_cate": 1.8768
+  }
+}

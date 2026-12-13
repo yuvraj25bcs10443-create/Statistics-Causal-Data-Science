@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ab-experimentation-causal-engine"
+version = "0.1.0"
+description = "Statistical A/B experimentation, CUPED variance reduction, FDR control, and Doubly-Robust CATE uplift engine."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.13", "scikit-learn>=1.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
